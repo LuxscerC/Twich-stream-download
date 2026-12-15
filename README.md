@@ -9,9 +9,13 @@
 ## Установка на компьютер (Windows / Linux / macOS)
 
 1. Установите Python (если ещё не установлен) — скачать можно с [python.org](https://www.python.org/downloads/)
-2. Скачайте этот репозиторий (кнопка Code → Download ZIP) или клонируйте его
-3. Откройте терминал / командную строку в папке с проектом
-4. Установите зависимости:
+2. Установите **aria2** (нужен для быстрой загрузки):
+   - **Windows**: скачайте с [github.com/aria2/aria2/releases](https://github.com/aria2/aria2/releases) и добавьте в PATH, либо установите через `winget install aria2` / `choco install aria2`
+   - **Linux**: `sudo apt install aria2` (Debian/Ubuntu) или `sudo dnf install aria2` (Fedora)
+   - **macOS**: `brew install aria2`
+3. Скачайте этот репозиторий (кнопка Code → Download ZIP) или клонируйте его
+4. Откройте терминал / командную строку в папке с проектом
+5. Установите зависимости:
 
 ```bash
 pip install -r requirements.txt
@@ -54,7 +58,7 @@ python download.py "ссылка" -o C:\Videos
 - Скачайте Termux с **F-Droid** (рекомендуется)  
   или из Google Play
 
-### Шаг 2. Обновите Termux и установите Python
+### Шаг 2. Обновите Termux и установите Python + aria2
 Откройте Termux и по очереди введите команды:
 
 ```bash
@@ -62,7 +66,7 @@ pkg update && pkg upgrade
 ```
 
 ```bash
-pkg install python git
+pkg install python git aria2
 ```
 
 ### Шаг 3. Скачайте этот проект
@@ -96,7 +100,6 @@ python download.py "https://www.twitch.tv/videos/1234567890"
 
 ## Важно
 - Если не работает, напишите: ```git pull```
-- 
 - Работает **только** с завершёнными стримами (VOD)
 - Живые трансляции скачать нельзя
 - Нужен стабильный интернет
