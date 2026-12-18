@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""
-Twitch VOD Downloader
-Улучшенный скрипт для скачивания завершённых стримов (VOD) с Twitch.
-Работает на Windows, Linux, macOS и Android (Termux).
-Требует: yt-dlp, aria2c (рекомендуется)
-"""
-
 import argparse
 import os
 import shutil
